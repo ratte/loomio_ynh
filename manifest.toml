@@ -8,7 +8,7 @@ description.en = "Discuss topics, vote on proposals and make decisions together"
 description.de = "Gemeinsam diskutieren, über Vorschläge abstimmen und Entscheidungen treffen"
 description.fr = "Discuter, voter sur des propositions et prendre des décisions ensemble"
 
-version = "3.19.1~ynh4"
+version = "3.22.0~ynh1"
 
 maintainers = ["ratte"]
 
@@ -68,8 +68,8 @@ ram.runtime = "700M"
 [resources]
     [resources.sources]
     [resources.sources.main]
-    url = "https://github.com/loomio/loomio/archive/refs/tags/v3.19.1.tar.gz"
-    sha256 = "54750a69df7d0703c68182e1348e5ade2e7370c259fdb5d6e8e0e822b584d70c"
+    url = "https://github.com/loomio/loomio/archive/refs/tags/v3.22.0.tar.gz"
+    sha256 = "a1feeb39fcbf962d34d17b8be45ceaaf897888debc0db2ab9db4e88f0092fdf3"
 
     [resources.system_user]
     # Loomio sends its mail through YunoHost's mail server
