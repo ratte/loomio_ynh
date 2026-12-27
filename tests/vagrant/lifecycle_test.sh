@@ -5,8 +5,8 @@ set -uo pipefail
 # shellcheck source=tests/vagrant/lib.sh
 source "$(dirname "$0")/lib.sh"
 
-readonly OLD_VERSION="3.18.0"
-readonly OLD_SHA256="e8fd75da245334d1fef003bd4f9a7933529606a97c6c56f25eeaa028efbca76a"
+readonly OLD_VERSION="3.19.1"
+readonly OLD_SHA256="54750a69df7d0703c68182e1348e5ade2e7370c259fdb5d6e8e0e822b584d70c"
 readonly BACKUP="loomio-lifecycle-test"
 readonly NEW_DOMAIN="moved.loomio-ynh.test"
 readonly TITLE="Lifecycle discussion"
